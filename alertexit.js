@@ -11,7 +11,7 @@ document.addEventListener("DOMContentLoaded", function () {
             <div style="background:#fff; padding:0px; border-radius:12px; max-width:680px; width:97%; text-align:center; position:relative; box-shadow:0 4px 20px rgba(0,0,0,0.25);">
                 <button id="close-exit-modal" type="button" aria-label="Cerrar ventana"
                         style="position:absolute; top:5px; right:5px; font-size:35px; line-height:1; background:none; border:none; cursor:pointer; color:#f10404;">&times;</button>
-               <a class="bton-modal-banner " href="https://api.whatsapp.com/send?phone=+51972186481&amp;text=Hola!%20Luis%20requiero%20servicio%20t%C3%A9cnico%20mi%20equipo%20es:" target="_blank"> <img src="img/soporte-tecnico-a-tu-alcance.png" alt="Soporte técnico de pc " style="width:100%;"></a>
+               <a class="bton-modal-banner " href="https://api.whatsapp.com/send?phone=+51972186481&amp;text=Hola!%20Luis%20requiero%20servicio%20t%C3%A9cnico%20mi%20equipo%20es:" target="_blank"> <img src="img/Soporte-tecnico-a-tu-alcance.png" alt="Soporte técnico de pc " style="width:100%;"></a>
             </div>
         </div>
     `;
